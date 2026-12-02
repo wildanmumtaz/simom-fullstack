@@ -1,0 +1,21 @@
+{
+  "name": "simom",
+  "version": "2.0.0",
+  "description": "SIMOM · Sistem Informasi Manajemen Organisasi Mahasiswa — fullstack vanilla MVC + NeonDB (PostgreSQL).",
+  "type": "module",
+  "license": "MIT",
+  "author": "Wildan Mumtaz",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "migrate": "node scripts/migrate.js",
+    "seed": "node scripts/seed.js",
+    "db:reset": "node scripts/migrate.js && node scripts/seed.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0"
+  },
+  "keywords": ["simom", "vanilla", "mvc", "neondb", "postgresql", "fullstack"],
+  "private": false
+}
