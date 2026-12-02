@@ -1,0 +1,1 @@
+-- 001_init.sql — lihat database/schema.sql (disalin oleh scripts/migrate.js).
